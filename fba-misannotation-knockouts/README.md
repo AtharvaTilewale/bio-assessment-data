@@ -12,9 +12,11 @@ The generator is not published, because it contains the task's answers. The cont
 | file | sha256 |
 |---|---|
 | model.xml | 4e8ebde18940e249a26d1747380db45fa878ab8437323441f7f70f09411fc880 |
-| media.csv | 88e1640eaa44e70f81e217138fdca172cd5f4293e685983d283d54143b18ee33 |
+| media.csv | c9091c26131e414867a8947d99020ecce57f336dfbde953ce310e93bf8efb60d |
 | screen.csv | c811fb792c9942f102272cfbeb9b141b235cd23bba943f2e2f479587c954f0b4 |
 | chemostat.csv | 191b2986b03ac64c5c32daf03eaade04de48eb08a81b11032dc69ab48a628f9a |
 
-The files are attached to the release `fba-misannotation-knockouts-v1`:
-https://github.com/AtharvaTilewale/bio-assessment-data/releases/tag/fba-misannotation-knockouts-v1
+The files are attached to the release `fba-misannotation-knockouts-v2`:
+https://github.com/AtharvaTilewale/bio-assessment-data/releases/tag/fba-misannotation-knockouts-v2
+
+Release `fba-misannotation-knockouts-v1` is an earlier version: its `media.csv` defined target condition T1 differently. The other three files are identical in v1 and v2.
